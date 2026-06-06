@@ -1,0 +1,18 @@
+# Binaries
+/subsnag
+/dist/
+*.exe
+*.test
+*.out
+
+# Go
+/vendor/
+
+# Local config & credentials (never commit tokens)
+config.local.*
+*.token
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
